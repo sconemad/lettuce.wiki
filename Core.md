@@ -1,4 +1,4 @@
-The core board houses, amongst other things, a [Microchip PIC18F97J60 microcontroller](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1335&dDocName=en026439), a 10Base-T ethernet port and a 1024 Kilobit EEPROM. The primary means of expansion is via the four Serial Peripheral Interface (SPI) bus headers, each with a corresponding 8 bit digital IO or digital IO/ADC header. In addition to this, other headers are provided for easily connecting push-buttons, USART peripherals, and other Lettuce boards or I2C peripherals via an SPI master/I2C connector.
+The core board houses, amongst other things, a [Microchip PIC18F97J60 microcontroller](https://www.microchip.com/wwwproducts/en/PIC18F97J60), a 10Base-T ethernet port and a 1024 Kilobit EEPROM. The primary means of expansion is via the four Serial Peripheral Interface (SPI) bus headers, each with a corresponding 8 bit digital IO or digital IO/ADC header. In addition to this, other headers are provided for easily connecting push-buttons, USART peripherals, and other Lettuce boards or I2C peripherals via an SPI master/I2C connector.
 
 ![Core schematic](https://github.com/sconemad/lettuce/blob/master/doc/core-schematic.png)
 
@@ -17,7 +17,7 @@ Some pictures of the core board in various stages of production:
 
 ## PIC18F97J60 Microcontroller
 
-The Lettuce-v1 core board is based around the [Microchip PIC18F97J60 microcontroller](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1335&dDocName=en026439).
+The Lettuce core board is based around the [Microchip PIC18F97J60 microcontroller](https://www.microchip.com/wwwproducts/en/PIC18F97J60).
 Its main features are:
 
 * 128K Bytes program memory
@@ -35,7 +35,7 @@ The core board runs at a voltage of 3.3v, and includes an onboard regulator and 
 
 ## 1024 Kbit EEPROM
 
-The core board includes a [Microchip 25LC1024](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1335&dDocName=en520389) 1024 Kbit serial EEPROM, which is connected to the board's SPI slave bus. This can be accessed at speeds of upto 20MHz.
+The core board includes a [Microchip 25LC1024](http://www.microchip.com/wwwproducts/en/25LC1024) 1024 Kbit serial EEPROM, which is connected to the board's SPI slave bus. This can be accessed at speeds of upto 20MHz.
 
 ## RJ45 Ethernet socket
 
