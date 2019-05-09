@@ -1,5 +1,7 @@
 Lettuce aims to be a networked embedded automation platform that is both lightweight and extensible. Its applications include automation, control and entertainment systems in the home, but is also suitable for use in industry.
 
+## Aims
+
 The initial goal of the project is to allow intelligent control of electrical systems commonly found in the home, for example:
 
 * Lighting
@@ -21,3 +23,9 @@ Lettuce is also a open project - all hardware designs and corresponding document
 Free software has been used wherever possible in this project, including:
 
 * [gEDA](http://www.geda-project.org/) - Circuit design and PCB layout
+
+## Hardware
+
+The Lettuce platform consists of a core board and a choice of optional plugin and extension boards:
+![Platform](https://github.com/sconemad/lettuce/blob/master/doc/lettuce-platform.png)
+
