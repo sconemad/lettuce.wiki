@@ -26,7 +26,7 @@ Free software has been used wherever possible in this project, including:
 
 ## Hardware
 
-The Lettuce platform consists of a core board and a choice of optional plugin and extension boards:
+The Lettuce platform consists of a [[Core]] board and a choice of optional plugin and extension boards:
 
 ![Platform](https://github.com/sconemad/lettuce/blob/master/doc/lettuce-platform.png)
 
