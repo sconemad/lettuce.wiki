@@ -2,15 +2,16 @@ The core board houses, amongst other things, a [Microchip PIC18F97J60 microcontr
 
 ![Core schematic](https://github.com/sconemad/lettuce/blob/master/doc/core-schematic.png)
 
+[Circuit schematic](https://www.sconemad.com/lettuce/hw/core/core-sch.pdf)
+
+[PCB layout](https://www.sconemad.com/lettuce/hw/core/core-pcb.pdf)
+
 Some pictures of the core board in various stages of production:
 
 ![Core board both sides](https://github.com/sconemad/lettuce/blob/master/doc/core-board.jpg)
 ![Core board showing holes](https://github.com/sconemad/lettuce/blob/master/doc/core-board-holes.jpg)
 ![Core board showing PIC](https://github.com/sconemad/lettuce/blob/master/doc/core-built-pic.jpg)
 ![Core board built](https://github.com/sconemad/lettuce/blob/master/doc/core-built-front.jpg)
-
-[Circuit schematic](https://www.sconemad.com/lettuce/hw/core/core-sch.pdf)
-[PCB layout](https://www.sconemad.com/lettuce/hw/core/core-pcb.pdf)
 
 # Hardware description
 
