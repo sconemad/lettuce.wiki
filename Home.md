@@ -1,0 +1,1 @@
+Lettuce aims to be a networked embedded automation platform that is both lightweight and extensible. Its applications include automation, control and entertainment systems in the home, but is also suitable for use in industry.
