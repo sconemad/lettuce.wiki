@@ -16,6 +16,8 @@ The idea is to design and implement everything required from the hardware level 
 * Firmware for embedded microcontroller(s)
 * Control interface/utility software for PCs
 
-Lettuce is also a open project - all hardware designs and corresponding documentation will be made available under the terms of the [TAPR Open Hardware License](https://tapr.org/ohl.html). Similarly, all source code (including source for any embedded firmware) will be made available under the terms of the [GNU General Public Licence](https://www.gnu.org/licenses/gpl-3.0.txt). Free software has been used wherever possible in this project, including:
+Lettuce is also a open project - all hardware designs and corresponding documentation will be made available under the terms of the [TAPR Open Hardware License](https://tapr.org/ohl.html). Similarly, all source code (including source for any embedded firmware) will be made available under the terms of the [GNU General Public Licence](https://www.gnu.org/licenses/gpl-3.0.txt).
+
+Free software has been used wherever possible in this project, including:
 
 * [gEDA](http://www.geda-project.org/) - Circuit design and PCB layout
