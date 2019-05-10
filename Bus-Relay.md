@@ -2,6 +2,10 @@ The IO Port Bus Relay Output plugin provides 8 power relay outputs fed from a co
 
 Note that the total current supplied through all the switched outputs at any time should not exceed 5A. The common supply input should be protected by a 5A fuse.
 
+[Circuit schematic (PDF)](https://github.com/sconemad/lettuce/blob/master/doc/ioport-busrelay-sch.pdf)
+
+[PCB layout (PDF)](https://github.com/sconemad/lettuce/blob/master/doc/ioport-busrelay-pcb.pdf)
+
 ## Interface
 
 The plugin is designed to interface with the IO Port lettuce plugin board via one of its IO port connectors.
