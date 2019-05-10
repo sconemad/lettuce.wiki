@@ -1,5 +1,3 @@
-# Auxiliary
-
 The Auxiliary board houses various less commonly used features that would not fit on the lettuce core board:
 
 * An LED to show system status
