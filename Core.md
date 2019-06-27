@@ -273,7 +273,7 @@ C19 | 100nF | 0805 | Reset circuit
 
 ID  | Value | Package | Description
 --- | ----- | ------- | -----------
-L1 | not critical	1206	Ethernet interface ferrite bead
+L1 | not critical | 1206 | Ethernet interface ferrite bead
 X1 | 25MHz | HC-49* | Oscillator crystal
 D1 | 1N4001A | 300mil axial | Power input rectifier
 D2 | Red LED | 3mm dia | Power on indicator
